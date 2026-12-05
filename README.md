@@ -39,7 +39,6 @@ def main():
         ["Flan de caramelo", "Postres", 9000],
         ["Porción de brownies con helado", "Postres", 16500],
     ]
-
     categoria_objetivo = "Platos fuertes"
     umbral_precio = 20000
 
