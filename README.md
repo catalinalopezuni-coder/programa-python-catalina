@@ -1,5 +1,3 @@
-# programa-python-catalina
-Mi primer repositorio en GitHub
 def calcular_precio_final(precio_base, categoria, categoria_objetivo, umbral_precio, porcentaje_descuento=0.15):
     """
     Calcula el precio final de un producto según las reglas de promoción:
@@ -15,7 +13,6 @@ def calcular_precio_final(precio_base, categoria, categoria_objetivo, umbral_pre
 
 
 def mostrar_menu_con_promocion(menu, categoria_objetivo, umbral_precio):
-
     print("=" * 65)
     print(f"PROMOCIÓN ACTIVA: 15% dto. en '{categoria_objetivo}' con precio > ${umbral_precio:,.0f}")
     print("=" * 65)
@@ -34,7 +31,6 @@ def mostrar_menu_con_promocion(menu, categoria_objetivo, umbral_precio):
 
 
 def main():
- 
     menu = [
         ["Bandeja corriente", "Platos fuertes", 18000],
         ["Pechuga a la plancha", "Platos fuertes", 28000],
@@ -43,7 +39,6 @@ def main():
         ["Flan de caramelo", "Postres", 9000],
         ["Porción de brownies con helado", "Postres", 16500],
     ]
-
 
     categoria_objetivo = "Platos fuertes"
     umbral_precio = 20000
